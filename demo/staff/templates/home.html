@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <header>
+            <!-- place navbar here -->
+        </header>
+        <main></main>
+        <footer>
+            <!-- place footer here -->
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </head>
+
+    <body>
+         <!-- NAVBAR -->
+        <nav class="navbar navbar-expand-sm bg-dark navbar-dark sticky-top">       
+            <a href="" class="navbar-brand">Logo</a>
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav">
+                        <li class="navbar-item"><a href="" class="nav-link">Home</a></li>
+                        <li class="navbar-item"><a href="{% url 'crs' %}" class="nav-link">Courses</a></li>
+                        <li class="navbar-item"><a href="{% url 'addcrs' %}" class="nav-link">Add Courses</a></li>
+                        <li class="navbar-item"><a href="" class="nav-link">Products</a></li>
+                        <li class="dropdown">
+                            <a href="" class="dropdown-toggle nav-link" data-bs-toggle="dropdown">Services</a>
+                            <ul class="dropdown-menu">
+                                <li class="dropdown-item">Service1</li>
+                                <li class="dropdown-item">Service2</li>
+                                <li class="dropdown-item">Service3</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <form action="" class="d-flex">
+                <input type="text" class="form-control">
+                <button class="btn btn-outline-light ms-3">Search</button>
+            </form>
+        </nav>
+        <h2 style="text-align: center;">Hi {{uname}} Welcome to Homepage</h2>
+        <ol>
+            {% for i in data %}
+                <li>{{i}}</li>
+            {% endfor %}
+        </ol>
+
+        <!-- CAROUSEL -->
+        <div id="demo" class="carousel-slide" data-bs-ride="carousel">
+             <div class="carousel-indicators">
+                <button type="button" data-bs-target="#demo"data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+             </div>
+             <div class="carousel-inner">
+                <div class="carousel-item active">
+                <img src="https://i.pinimg.com/736x/7b/f1/49/7bf1492cabfcbd6a8b36ee0ff0e471c2.jpg" alt="Los Angeles" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                <img src="https://i.pinimg.com/1200x/2e/10/23/2e102370e00d7724dac9c4f605c639ca.jpg" alt="Chicago" class="d-block w-100">
+                </div>
+                <div class="carousel-item">
+                <img src="" alt="New York" class="d-block w-100">
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+        </div>
+    
+        
+
+    </body>
+</html>
